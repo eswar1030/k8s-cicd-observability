@@ -1,11 +1,11 @@
 pipeline {
     agent any
 
-    environment {
-        REGISTRY_USER = 'eswar1030'
-        IMAGE_NAME    = 'k8s-demo-app'
-        IMAGE_TAG     = "${BUILD_NUMBER}"
-    }
+ environment {
+    REGISTRY_USER = 'eswarpala1988' // <-- Update this!
+    IMAGE_NAME    = 'k8s-demo-app'
+    IMAGE_TAG     = "${BUILD_NUMBER}"
+}
 
     stages {
         stage('Checkout') {
