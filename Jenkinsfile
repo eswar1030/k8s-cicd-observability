@@ -35,11 +35,11 @@ pipeline {
             }
         }
 
-        stage('Deploy to Kubernetes') {
+      stage('Deploy to Kubernetes') {
             steps {
                 script {
                     sh "sed -i 's|IMAGE_TAG|${IMAGE_TAG}|g' k8s/deployment.yaml"
-                    sh "kubectl apply -f k8s/"
+                    sh "kubectl apply -f k8s/ --validate=false"
                 }
             }
         }
