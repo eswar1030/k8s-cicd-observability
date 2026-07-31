@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: demo-app
-        image: eswar1030/k8s-demo-app:IMAGE_TAG
+        image: eswarpala1988/k8s-demo-app:IMAGE_TAG
         ports:
         - containerPort: 5000
         resources:
